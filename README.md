@@ -1,10 +1,10 @@
 # RaDaR: Rare Disease navigatoR
 
-RaDaR (**Rare Disease navigatoR**) is a 32B-parameter reasoning language model for rare-disease differential diagnosis from free-text clinical narratives. It was initialized from `DeepSeek-R1-Distill-Qwen-32B` and trained through supervised fine-tuning (SFT) and direct preference optimization (DPO). The training corpus described in the paper contains 49,170 publicly available rare-disease cases and 104,666 phenotype-anchored synthetic cases.
+RaDaR (**Rare Disease navigatoR**) is a 32B-parameter reasoning language model for rare-disease differential diagnosis from free-text clinical narratives. It was initialized from `DeepSeek-R1-Distill-Qwen-32B` and trained through supervised fine-tuning (SFT) and direct preference optimization (DPO). The training corpus contains 49,170 publicly available rare-disease cases and 104,666 phenotype-anchored synthetic cases.
 
 [Model weights](https://huggingface.co/sczzz/RaDaR-32B) · [Paper](https://arxiv.org/abs/2606.24510) · [Web application](https://raredx.datummed.com)
 
-## What is included
+---
 
 This repository provides:
 
